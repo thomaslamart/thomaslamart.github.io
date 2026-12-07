@@ -67,6 +67,10 @@ export const UI_STRINGS = {
     'hobbies.music.title': 'Musique',
     'hobbies.music.desc': 'Mes playlists du moment sont sur Spotify.',
     'hobbies.music.link': 'Écouter sur Spotify',
+    'hobbies.ai.title': 'Projets IA',
+    'hobbies.ai.desc': "Quand une appli me manque, je la construis avec l'IA : simple, soignée, et pensée pour l'usage plutôt que pour la collecte de données.",
+    'hobbies.ai.cocorico.desc': "Mon appli d'apprentissage sur mesure : une expérience soignée que j'enrichis au fil de ce qui m'intéresse, à commencer par les départements.",
+    'hobbies.ai.quigatequi.desc': "Le tirage au sort de cadeaux sans email ni inscription ni pub : chacun découvre son nom grâce à un lien chiffré, même sans adresse mail.",
 
     'footer.eyebrow': 'Contact & Disponibilité',
     'footer.title': 'Échangeons autour de vos enjeux E-commerce, Omnicanal & Projets SI.',
@@ -132,6 +136,10 @@ export const UI_STRINGS = {
     'hobbies.music.title': 'Music',
     'hobbies.music.desc': 'My current playlists are on Spotify.',
     'hobbies.music.link': 'Listen on Spotify',
+    'hobbies.ai.title': 'AI side projects',
+    'hobbies.ai.desc': "When an app I need doesn't exist, I build it with AI: simple, polished, and designed for use rather than data collection.",
+    'hobbies.ai.cocorico.desc': "My tailor-made learning app: a polished experience I keep expanding with whatever interests me, starting with the French departments.",
+    'hobbies.ai.quigatequi.desc': "A gift-exchange draw with no email, no sign-up and no ads: everyone discovers their name through an encrypted link.",
 
     'footer.eyebrow': 'Contact & Availability',
     'footer.title': 'Let’s discuss your E-Commerce, Omnichannel & IT challenges.',

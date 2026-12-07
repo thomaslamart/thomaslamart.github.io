@@ -221,9 +221,39 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- Projets IA -->
+          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col shadow-editorial">
+            <div class="hobby-icon" aria-hidden="true">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z" />
+              </svg>
+            </div>
+            <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.ai.title">Projets IA</h3>
+            <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.ai.desc">
+              Quand une appli me manque, je la construis avec l'IA : simple, soignée, et pensée pour l'usage plutôt que pour la collecte de données.
+            </p>
+            <div class="mt-auto flex flex-col">
+              <div class="ai-project">
+                <a href="https://cocorico.thomaslamart.fr" target="_blank" rel="noopener noreferrer" class="hobby-link">
+                  <span>Cocorico</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <p class="text-sm text-inkSecondary leading-relaxed mt-1.5" data-i18n="hobbies.ai.cocorico.desc">Mon appli d'apprentissage sur mesure : une expérience soignée que j'enrichis au fil de ce qui m'intéresse, à commencer par les départements.</p>
+              </div>
+              <div class="ai-project">
+                <a href="https://quigatequi.thomaslamart.fr" target="_blank" rel="noopener noreferrer" class="hobby-link">
+                  <span>QuiGateQui</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <p class="text-sm text-inkSecondary leading-relaxed mt-1.5" data-i18n="hobbies.ai.quigatequi.desc">Le tirage au sort de cadeaux sans email ni inscription ni pub : chacun découvre son nom grâce à un lien chiffré, même sans adresse mail.</p>
+              </div>
+            </div>
+          </article>
+
           <!-- Échecs + Elo live -->
-          <article class="hobby-card md:col-span-2 bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col md:flex-row md:items-stretch gap-6 md:gap-10 shadow-editorial">
-            <div class="flex-1 flex flex-col">
+          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col shadow-editorial">
+            <div class="flex flex-col">
               <div class="hobby-icon" aria-hidden="true">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                   <circle cx="12" cy="6" r="2.6" />
@@ -231,16 +261,12 @@
                 </svg>
               </div>
               <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.chess.title">Échecs</h3>
-              <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.chess.desc">
+              <p class="text-sm text-inkSecondary leading-relaxed mb-5" data-i18n="hobbies.chess.desc">
                 Joueur régulier sur chess.com.
               </p>
-              <a href="https://www.chess.com/member/l-am-art" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">
-                <span data-i18n="hobbies.chess.link">Voir mon profil chess.com</span>
-                <span aria-hidden="true">↗</span>
-              </a>
             </div>
 
-            <div id="chessElo" class="chess-live md:w-[340px] lg:w-[380px] shrink-0" data-state="loading" aria-live="polite">
+            <div id="chessElo" class="chess-live mb-6" data-state="loading" aria-live="polite">
               <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 mb-1.5">
                 <span class="text-[11px] uppercase tracking-[0.14em] font-semibold text-inkSecondary" data-i18n="hobbies.chess.label">Elo rapide</span>
                 <span class="live-badge">
@@ -248,7 +274,7 @@
                   <span data-i18n="hobbies.chess.live">En direct</span>
                 </span>
               </div>
-              <div class="font-editorial text-5xl lg:text-6xl font-semibold text-inkPrimary">
+              <div class="font-editorial text-4xl font-semibold text-inkPrimary">
                 <span id="chessEloValue">····</span>
               </div>
               <p class="chess-meta text-[11px] text-inkSecondary mt-2 leading-snug">
@@ -256,18 +282,22 @@
                 <span class="chess-meta-error" data-i18n="hobbies.chess.error">Données momentanément indisponibles</span>
               </p>
             </div>
+            <a href="https://www.chess.com/member/l-am-art" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">
+              <span data-i18n="hobbies.chess.link">Voir mon profil chess.com</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </article>
 
           <!-- Trail -->
-          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col shadow-editorial">
+          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-6 flex flex-col shadow-editorial hobby-card-sm">
             <div class="hobby-icon" aria-hidden="true">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 19l6-10 4 6 2.5-3.5L21 19H3z" />
                 <path stroke-linecap="round" stroke-linejoin="round" d="M7.6 11.4l1.4 1.1 1.3-1.2" />
               </svg>
             </div>
-            <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.trail.title">Trail</h3>
-            <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.trail.desc">
+            <h3 class="font-editorial text-xl font-semibold text-inkPrimary mb-2" data-i18n="hobbies.trail.title">Trail</h3>
+            <p class="text-sm text-inkSecondary leading-relaxed mb-4" data-i18n="hobbies.trail.desc">
               Sentiers et dénivelé autour d'Annecy.
             </p>
             <a href="https://www.strava.com/athletes/199996778" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">
@@ -277,7 +307,7 @@
           </article>
 
           <!-- Musique -->
-          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-7 flex flex-col shadow-editorial">
+          <article class="hobby-card bg-cardBg border border-hairline rounded-2xl p-5 sm:p-6 flex flex-col shadow-editorial hobby-card-sm">
             <div class="hobby-icon" aria-hidden="true">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 18V6l11-2v12" />
@@ -285,8 +315,8 @@
                 <circle cx="17.5" cy="16" r="2.5" />
               </svg>
             </div>
-            <h3 class="font-editorial text-2xl font-semibold text-inkPrimary mb-3" data-i18n="hobbies.music.title">Musique</h3>
-            <p class="text-sm text-inkSecondary leading-relaxed mb-6" data-i18n="hobbies.music.desc">
+            <h3 class="font-editorial text-xl font-semibold text-inkPrimary mb-2" data-i18n="hobbies.music.title">Musique</h3>
+            <p class="text-sm text-inkSecondary leading-relaxed mb-4" data-i18n="hobbies.music.desc">
               Mes playlists du moment sont sur Spotify.
             </p>
             <a href="https://open.spotify.com/user/yo72ozf49ramgm3i0zcpttfvl" target="_blank" rel="noopener noreferrer" class="hobby-link mt-auto">

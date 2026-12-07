@@ -180,6 +180,31 @@ body {
   margin-top: auto;
 }
 
+.hobby-card-sm .hobby-icon {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 1rem;
+}
+
+.hobby-card-sm .hobby-link {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+}
+
+.hobby-link-next {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+}
+
+.ai-project + .ai-project {
+  margin-top: 1rem;
+}
+
+.ai-project .hobby-link {
+  margin-top: 0;
+  padding-top: 0.75rem;
+}
+
 .hobby-link:hover {
   color: var(--accent-red);
 }

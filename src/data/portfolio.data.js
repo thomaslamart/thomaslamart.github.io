@@ -52,7 +52,7 @@ export const UI_STRINGS = {
     'career.title': 'Parcours Professionnel',
 
     'hobbies.eyebrow': 'Hors du bureau',
-    'hobbies.title': 'Ce qui me fait avancer en dehors des projets.',
+    'hobbies.title': "Ce qui m'anime en dehors du travail.",
     'hobbies.chess.title': 'Échecs',
     'hobbies.chess.desc': "Joueur régulier sur chess.com.",
     'hobbies.chess.label': 'Elo rapide',
@@ -121,7 +121,7 @@ export const UI_STRINGS = {
     'career.title': 'Professional Experience',
 
     'hobbies.eyebrow': 'Beyond work',
-    'hobbies.title': 'What keeps me moving outside of projects.',
+    'hobbies.title': 'What drives me beyond work.',
     'hobbies.chess.title': 'Chess',
     'hobbies.chess.desc': 'Regular player on chess.com.',
     'hobbies.chess.label': 'Rapid Elo',
